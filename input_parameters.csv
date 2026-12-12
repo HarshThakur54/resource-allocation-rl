@@ -1,0 +1,10 @@
+Parameter,Input_Value,Unit / Type,Description
+n_servers,4,Servers,Total heterogeneous processing nodes in cluster
+server_speeds,"0.8, 1.0, 1.2, 1.4",Units / sec,Processing rates of Server 0 to Server 3
+max_load,60.0,Capacity Units,Maximum backlog queue threshold per server
+episode_steps,200,Decisions,Total job allocation steps per evaluation episode
+arrival_rate,1.0,Jobs / sec,Arrival rate lambda for Exponential interarrival times
+job_distribution,"Gamma(shape=2.0, scale=1.5)",Distribution,Stochastic distribution of base job sizes
+min_job_size,0.5,Units,Lower bound clip for job computational demand
+max_job_size,8.0,Units,Upper bound clip for job computational demand
+random_seed,42,Integer,Base pseudo-random seed used for reproducibility
